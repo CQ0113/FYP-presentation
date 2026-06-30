@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1920,height=1080">
+<title>Package Diagram</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700;800&family=Cormorant+Garamond:wght@600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<script src="../shared/motion.js" defer></script>
+</head>
+<body>
+<main class="slide dark">
+  <div class="mast"><div class="brand"><img src="../assets/thesis/utm-logo.png" alt="UTM logo"><span>PsyCare 2.0</span></div><div>FYP Presentation</div></div>
+  <div class="content">
+
+    <p class="kicker">Architecture evidence</p>
+    <h1 style="font-size:54px; max-width:1520px;">Figure 4.10 turns the architecture into a package flow: users to React views, Laravel modules, Supabase persistence, and external AI services.</h1>
+    <div class="package-grid" style="margin-top:24px;">
+      <div>
+        <div class="image-frame package-original">
+          <img src="../assets/thesis/package-diagram.png" data-modal-width="980px" alt="Figure 4.10 Package Diagram for PsyCare 2.0">
+        </div>
+        <p class="caption" style="color:rgba(255,253,248,0.66);">Figure 4.10 Package Diagram for PsyCare 2.0</p>
+      </div>
+      <div class="panel package-lens">
+        <div class="actor-flow">
+          <div class="actor-chip"><b>Client</b><span>Appointment, support, self-service</span></div>
+          <div class="actor-chip"><b>Admin</b><span>Scheduling and moderation</span></div>
+          <div class="actor-chip"><b>Counsellor</b><span>Triage and session context</span></div>
+          <div class="actor-chip"><b>Web browser</b><span>Role portals open the system</span></div>
+        </div>
+        <div class="package-stack">
+          <div class="pkg-layer" style="--accent:#e44d5e;"><div class="tag">View layer</div><div><h3>Inertia React Views</h3><p>Client, admin, and counsellor portal screens render the user-facing workflows.</p></div></div>
+          <div class="pkg-layer" style="--accent:#ffb25f;"><div class="tag">Routing layer</div><div><h3>Laravel Routes + Inertia</h3><p>Requests are submitted through web routes and returned as page props or responses.</p></div></div>
+          <div class="pkg-layer" style="--accent:#72d2bd;"><div class="tag">Application layer</div><div><h3>Controllers and Feature Modules</h3><p>User management, appointments, telemedicine, declaration, chatbot, tracking, resources, forum, and assessments.</p></div></div>
+          <div class="pkg-layer" style="--accent:#83a9ff;"><div class="tag">Service layer</div><div><h3>Application Services and Adapters</h3><p>Meeting links, CSV import, notifications, AI counsellor service, forum safety review, QR and file storage.</p></div></div>
+          <div class="pkg-layer" style="--accent:#c79bff;"><div class="tag">Model layer</div><div><h3>Domain Models and Business Records</h3><p>Identity, appointment, attendance, declaration, tracking, resource, forum, and psychometric records.</p></div></div>
+          <div class="pkg-layer" style="--accent:#f2d27c;"><div class="tag">Data and external</div><div><h3>Supabase + platform services</h3><p>PostgreSQL persistence connects with storage, email delivery, online meeting, and AI/NLP screening services.</p></div></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div class="folio"><span>Package Diagram</span><span>13 / 21</span></div>
+</main>
+</body>
+</html>

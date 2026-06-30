@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1920,height=1080">
+<title>Sequence Diagram</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700;800&family=Cormorant+Garamond:wght@600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<script src="../shared/motion.js" defer></script>
+</head>
+<body>
+<main class="slide">
+  <div class="mast"><div class="brand"><img src="../assets/thesis/utm-logo.png" alt="UTM logo"><span>PsyCare 2.0</span></div><div>FYP Presentation</div></div>
+  <div class="content">
+
+    <p class="kicker">Dynamic behaviour</p>
+    <h1 style="font-size:72px;">AS01 shows how booking connects UI, controller, data models, database, and meeting-link service.</h1>
+    <div class="grid cols-2" style="margin-top:34px; grid-template-columns:1.1fr .9fr;">
+      <div class="image-frame" style="height:640px;"><img src="../assets/thesis/sequence-appointment.jpg" alt="AS01 appointment sequence diagram"></div>
+      <div class="panel">
+        <h3>Key flow to explain</h3>
+        <div class="grid" style="gap:18px; margin-top:24px;">
+          <div class="flow-step panel"><p class="n">Client</p><p class="lead" style="font-size:30px;">Opens smart appointment form and selects booking type.</p></div>
+          <div class="flow-step panel"><p class="n">System</p><p class="lead" style="font-size:30px;">Loads profile, available slots, validates request, creates appointment and declaration.</p></div>
+          <div class="flow-step panel"><p class="n">Online</p><p class="lead" style="font-size:30px;">If online, meeting link is generated and stored for the session.</p></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div class="folio"><span>Sequence Diagram</span><span>14 / 21</span></div>
+</main>
+</body>
+</html>

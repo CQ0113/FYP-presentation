@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1920,height=1080">
+<title>Database Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700;800&family=Cormorant+Garamond:wght@600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<script src="../shared/motion.js" defer></script>
+</head>
+<body>
+<main class="slide">
+  <div class="mast"><div class="brand"><img src="../assets/thesis/utm-logo.png" alt="UTM logo"><span>PsyCare 2.0</span></div><div>FYP Presentation</div></div>
+  <div class="content">
+
+    <p class="kicker">Data structure</p>
+    <h1 style="font-size:72px;">Database design supports traceability from client activity to counsellor review.</h1>
+    <div class="grid cols-2" style="margin-top:34px; grid-template-columns:1.25fr .75fr;">
+      <div class="image-frame" style="height:640px;"><img src="../assets/thesis/erd-core.png" alt="Core ERD diagram"></div>
+      <div class="panel">
+        <h3>Key entities</h3>
+        <div class="module-list" style="grid-template-columns:1fr 1fr; margin-top:22px; font-size:23px;">
+          <div>users</div><div>appointments</div><div>counsellor_slots</div><div>attendance_records</div><div>psychometric_submissions</div><div>risk_flags</div><div>emotion_logs</div><div>chatbot_sessions</div><div>forum_posts</div><div>resource_library_items</div>
+        </div>
+        <p class="lead" style="font-size:30px; margin-top:28px;">The schema links operational records with mental-health monitoring signals while preserving role boundaries.</p>
+      </div>
+    </div>
+
+  </div>
+  <div class="folio"><span>Database Design</span><span>15 / 21</span></div>
+</main>
+</body>
+</html>
